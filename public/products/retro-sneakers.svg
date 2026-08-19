@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#f5f5f5"/>
+  <path d="M70 270 L110 170 L150 190 L200 110 L250 190 L290 150 L330 270 Z" fill="#262626" stroke="#171717" stroke-width="2"/>
+  <ellipse cx="200" cy="290" rx="130" ry="25" fill="#404040"/>
+  <text x="200" y="360" text-anchor="middle" fill="#a3a3a3" font-family="system-ui,sans-serif" font-size="14">Retro Sneakers</text>
+</svg>

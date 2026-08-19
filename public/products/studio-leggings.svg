@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#f5f5f5"/>
+  <path d="M150 140 L250 140 L260 300 L140 300 Z" fill="#404040" stroke="#262626" stroke-width="2"/>
+  <line x1="200" y1="140" x2="200" y2="300" stroke="#525252" stroke-width="1"/>
+  <text x="200" y="360" text-anchor="middle" fill="#a3a3a3" font-family="system-ui,sans-serif" font-size="14">Studio Leggings</text>
+</svg>

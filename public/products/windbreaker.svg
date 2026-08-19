@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#f5f5f5"/>
+  <path d="M90 180 L310 180 L290 300 L110 300 Z" fill="#a3a3a3" stroke="#737373" stroke-width="2"/>
+  <path d="M90 180 L200 120 L310 180" fill="none" stroke="#737373" stroke-width="2"/>
+  <text x="200" y="360" text-anchor="middle" fill="#a3a3a3" font-family="system-ui,sans-serif" font-size="14">Windbreaker</text>
+</svg>
